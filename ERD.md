@@ -1,1 +1,1 @@
-추가 예정
+![ERD](https://user-images.githubusercontent.com/49057625/126986398-4af7a67f-5cb6-440a-a3fc-243d8fac9b1d.png)
